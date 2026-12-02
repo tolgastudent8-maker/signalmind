@@ -1,6 +1,6 @@
 # SignalMind Guard
 
-**Ajanınız işlem yapmadan önce, kanıtını göstersin.**
+**Ajanınız işlem yapmadan önce, kanıtını göstersin.** 
 
 Trading botlarına her gün daha fazla yetki ve para emanet ediliyor. Ama bir botun *neye dayanarak* işlem açtığını kimse denetlemiyor: Telegram'daki tek bir söylenti, birbirinin kopyası üç "kaynak" ya da haber metnine gizlenmiş bir talimat, botu gerçek bir emre sürükleyebilir.
 
